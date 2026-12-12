@@ -1,0 +1,8 @@
+build/
+*.o
+*.bin
+*.iso
+*.img
+*.log
+.DS_Store
+Thumbs.db
